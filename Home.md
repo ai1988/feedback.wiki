@@ -16,6 +16,12 @@ field: question, type: TEXT, ALLOW_NULL
 
 }
 
-Second table:  settings
+
+Then you will need to edit db_connect.php file:
+
+$servername = "localhost"; //Usually localhost
+$username = "your_username";
+$password = "your_password";
+$dbname = "your_db_name";
 
 
