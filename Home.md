@@ -1,4 +1,4 @@
-Welcome to the feedback!
+Welcome to the feedback web app!
 
 You will need to create a MYSQLi database with two tables (use UTF_8_general_ci) :
 
